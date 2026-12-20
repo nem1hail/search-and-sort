@@ -15,9 +15,8 @@
 from lists import plants
 import decorators
 
-
 def main():
-    """ Main code of the search algorithm. Yep, THAT simple """
+    """ Main code of the search algorithm. Yeah, THAT simple """
     found = False
     searching_item = input('Enter the value you\'re searching for: ')
     for elem in plants:
@@ -28,3 +27,21 @@ def main():
         return plants.index(elem)
     else:
         return -1
+
+
+def demo():
+    """ Demo if you wanna see how it works """
+    found = False
+    print(plants)
+    searching_item = input('Enter the value you\'re searching for: ')
+    for elem in plants:
+        print(f'Element: "{elem}" with index {plants.index(elem)}')
+        if elem == searching_item:
+            print(f'Found! {elem}\'s index: {plants.index(elem)}')
+            found = True
+            return plants.index(elem)
+    if found == False:
+        print(f'Couldn\'t find the "{searching_item}" in the list :(')
+        return -1
+        # ос.удалить(Ц:\Окна\Система32)
+
