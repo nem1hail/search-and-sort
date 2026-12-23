@@ -15,6 +15,7 @@
 from lists import plants
 import decorators
 
+@decorators.memory_measure
 def main(items):
     """ Main code of the search algorithm. Yeah, THAT simple """
     found = False
@@ -44,5 +45,6 @@ def demo(items):
         print(f'Couldn\'t find the "{searching_item}" in the list :(')
         return -1
         # ос.удалить(Ц:\Окна\Система32)
+
 
 print(main(plants))

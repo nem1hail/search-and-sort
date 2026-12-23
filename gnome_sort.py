@@ -13,6 +13,8 @@
 """
 
 from lists import numbers
+import decorators
+
 
 def main(items):
     i = 1
@@ -39,3 +41,4 @@ def demo(items):
             i -= 1
     return items
 
+print(demo(numbers))
